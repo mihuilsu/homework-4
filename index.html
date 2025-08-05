@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="body">
+    <main class="main" id="main">
+        <h2 class="header-class">
+            Using for class="title-class" <br>in element &lt;h2&gt;<br>Selector specificity 10
+        </h2>
+        <h3 id="header-id">
+            Using for id="title-id"<br> in element &lt;h3&gt;<br>Selector specificity 100
+        </h3>
+        <h4 title="header-attribute">
+            Using for attribute "title" <br>in element &lt;h4&gt;<br>Selector specificity 10
+        </h4>
+        <h5>
+            Using for element &lt;h5&gt;<br>which inserted in element &lt;body&gt;<br>Selector specificity 2
+        </h5>
+        <h6>
+            Using for element &lt;h6&gt;<br>which child to element &lt;main&gt;<br>on 1st level<br>Selector specificity
+            2
+        </h6>
+        <p>
+            Using for element &lt;p&gt;<br>which child to element &lt;main&gt;<br>which child to element
+            &lt;body&gt;<br>Selector specificity 3
+        </p>
+        <article class="article">
+            <h1>
+                Using for element &lt;h1&gt;<br>Selector specificity 1
+            </h1>
+            <div id="span">
+                Using element &lt;div&gt; with attribute and pseudoelement<br>which child to element &lt;article&gt;
+                with class article<br>which child to identificator #main <br>inserted in element &lt;body&gt; with class
+                body <br>Selector specificity 133
+            </div>
+            <div title="div">
+                Using for attribute "title" <br>which going firstly after &lt;div&gt; with attribute "id"<br>which child
+                to class .article <br>which child to class .main and id #main<br> which inserted in element &lt;body&gt;
+                <br>Selector specificity 142
+            </div>
+            <div title="div">
+                Using for attribute "title" <br>which last of all the same attributes <br> is child to element
+                &lt;article&gt; <br>with class and attribute <br> Selector specificity 41
+            </div>
+        </article>
+    </main>
+</body>
+
+</html>

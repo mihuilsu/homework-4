@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: gray;
+    font-weight: bold;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+h1 {
+    background-color: red;
+}
+
+.header-class {
+    background-color: green;
+}
+
+#header-id {
+    background-color: darkorchid;
+}
+
+[title] {
+    background-color: blue;
+}
+
+body h5 {
+    background-color: crimson;
+}
+
+main>h6 {
+    background-color: deeppink;
+}
+
+body>main>p {
+    background-color: orangered;
+}
+
+.body #main>article.article>div[id]::first-line {
+    background-color: turquoise;
+}
+
+body .main#main>.article>div[id]+[title] {
+    background-color: gold;
+}
+
+article.article[class]>[title]:last-of-type {
+    background-color: salmon;
+}
